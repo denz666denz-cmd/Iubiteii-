@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<title>Dacă mă iubești 💖</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #ffe6f0;
+    padding-top: 40px;
+  }
+  button {
+    padding: 15px 25px;
+    font-size: 18px;
+    margin: 20px;
+    cursor: pointer;
+    border-radius: 12px;
+    border: none;
+  }
+  #yes {
+    background: #ff4d88;
+    color: white;
+  }
+  #no {
+    background: #999;
+    color: white;
+    position: absolute;
+  }
+  img {
+    max-width: 90%;
+    border-radius: 15px;
+    margin-top: 20px;
+  }
+</style>
+</head>
+<body>
+
+<h1 id="text">Dacă mă iubești spune acum!!!! 💘</h1>
+
+<button id="yes">Daaaa ❤️</button>
+<button id="no">Nu 😜</button>
+
+<div id="content"></div>
+
+<script>
+let step = 0;
+
+document.getElementById("no").addEventListener("mouseover", () => {
+  const x = Math.random() * (window.innerWidth - 100);
+  const y = Math.random() * (window.innerHeight - 50);
+  no.style.left = x + "px";
+  no.style.top = y + "px";
+});
+
+document.getElementById("yes").addEventListener("click", () => {
+  step++;
+  if (step === 1) {
+    document.getElementById("text").innerHTML = "Daaaaaaaa 😍😍😍";
+    document.getElementById("content").innerHTML =
+      '<img src="img1.jpg">';
+  } 
+  else if (step === 2) {
+    document.getElementById("text").innerHTML =
+      "Și eu te iubesc mult 💖💖💖 ești cea mai scumpă Stefi 💕";
+    document.getElementById("content").innerHTML =
+      '<img src="img2.jpg">';
+    document.getElementById("yes").style.display = "none";
+    document.getElementById("no").style.display = "none";
+  }
+});
+</script>
+
+</body>
+</html>
